@@ -1,0 +1,22 @@
+# dependencies
+/node_modules
+
+# next.js
+/.next/
+/out/
+
+# env files — NUNCA commitar
+.env.local
+.env.production
+
+# debug
+npm-debug.log*
+
+# misc
+.DS_Store
+*.pem
+
+# vercel / netlify
+.vercel
+.netlify
+tsconfig.tsbuildinfo
